@@ -316,3 +316,13 @@ FINANCIAL OPERATIONS
 
 ---
 
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:123B68,100:00B4D8&height=120&section=footer&animation=fadeIn" width="100%"/>
+
+<h3>THANK YOU FOR VISITING MY PORTFOLIO</h3>
+
+<p>Building Knowledge | Analysing Finance | Creating Impact</p>
+
+</div>
+
