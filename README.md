@@ -165,10 +165,10 @@ A study of customer due diligence, AML controls and financial crime prevention.
 <h2 align="center">🤝 LET'S CONNECT</h2>
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://linkedin.com/in/anil-kumawat-a605b9307">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:anilkumawat9867@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
