@@ -81,3 +81,23 @@ Advanced Excel • Microsoft PowerPoint • Microsoft Office • Financial Data 
 **BUILDING KNOWLEDGE. ANALYSING FINANCE. CREATING IMPACT.**
 
 </div>
+
+---
+
+# 📊 GITHUB PERFORMANCE DASHBOARD
+
+<div align="center">
+
+### GitHub Statistics
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+
+### Contribution Activity
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true" />
+
+</div>
+
+---
