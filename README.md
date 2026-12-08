@@ -102,3 +102,71 @@ A study of customer due diligence, AML controls and financial crime prevention.
 
 ---
 
+---
+
+<h2 align="center">⚡ FINANCE & PROFESSIONAL EXPERTISE</h2>
+
+<p align="center">
+  <i>Core Competencies | Financial Knowledge | Technical Skills</i>
+</p>
+
+<table width="100%">
+<tr>
+<td align="center" width="50%">
+
+<h3>🏦 Investment Banking</h3>
+
+<img src="https://img.shields.io/badge/Investment_Banking-123B68?style=for-the-badge"/>
+<br/><br/>
+<img src="https://img.shields.io/badge/Trade_Life_Cycle-174A7E?style=flat-square"/>
+<img src="https://img.shields.io/badge/Capital_Markets-174A7E?style=flat-square"/>
+
+</td>
+<td align="center" width="50%">
+
+<h3>📊 Financial Analysis</h3>
+
+<img src="https://img.shields.io/badge/Financial_Analysis-123B68?style=for-the-badge"/>
+<br/><br/>
+<img src="https://img.shields.io/badge/IPO_Analysis-174A7E?style=flat-square"/>
+<img src="https://img.shields.io/badge/Bank_Reconciliation-174A7E?style=flat-square"/>
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+<h3>🛡️ Compliance</h3>
+
+<img src="https://img.shields.io/badge/KYC-123B68?style=for-the-badge"/>
+<br/><br/>
+<img src="https://img.shields.io/badge/AML-174A7E?style=flat-square"/>
+<img src="https://img.shields.io/badge/Customer_Due_Diligence-174A7E?style=flat-square"/>
+
+</td>
+<td align="center">
+
+<h3>💻 Technical Skills</h3>
+
+<img src="https://img.shields.io/badge/Advanced_Excel-123B68?style=for-the-badge"/>
+<br/><br/>
+<img src="https://img.shields.io/badge/Microsoft_Office-174A7E?style=flat-square"/>
+<img src="https://img.shields.io/badge/PowerPoint-174A7E?style=flat-square"/>
+
+</td>
+</tr>
+</table>
+
+---
+
+<h2 align="center">📌 PROFESSIONAL STRENGTHS</h2>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Analytical_Thinking-00A6C7?style=flat-square"/>
+<img src="https://img.shields.io/badge/Attention_to_Detail-00A6C7?style=flat-square"/>
+<img src="https://img.shields.io/badge/Problem_Solving-00A6C7?style=flat-square"/>
+<img src="https://img.shields.io/badge/Adaptability-00A6C7?style=flat-square"/>
+</p>
+
+---
+
