@@ -84,20 +84,21 @@ Advanced Excel • Microsoft PowerPoint • Microsoft Office • Financial Data 
 
 ---
 
-# 📊 GITHUB PERFORMANCE DASHBOARD
+---
 
-<div align="center">
+# 💼 FEATURED FINANCE PROJECTS
 
-### GitHub Statistics
+### 🏦 Banking Operations & Financial Analysis
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+Practical analysis of banking operations, transaction verification and reconciliation.
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+### 📈 IPO Analysis & Valuation
 
-### Contribution Activity
+Research on IPO processes, issue pricing, subscription trends and valuation.
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true" />
+### 🛡️ KYC & AML Case Study
 
-</div>
+A study of customer due diligence, AML controls and financial crime prevention.
 
 ---
+
