@@ -24,9 +24,9 @@ I enjoy analysing financial information, understanding banking processes and exp
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Anil kumawat-web&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Anilkumawat-web&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="49%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anil kumawat-web&layout=compact&theme=tokyonight&hide_border=true" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anilkumawat-web&layout=compact&theme=tokyonight&hide_border=true" width="49%"/>
 
 </div>
 
