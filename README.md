@@ -203,4 +203,25 @@ flowchart TD
 
 ---
 
+# 📈 INITIAL PUBLIC OFFERING – IPO PROCESS
+
+```mermaid
+flowchart TD
+    A["Company Decides to Go Public"] --> B["Appoints Investment Bankers"]
+    B --> C["Due Diligence"]
+    C --> D["Draft Prospectus"]
+    D --> E["Regulatory Approval"]
+    E --> F["IPO Opens for Subscription"]
+    F --> G["Investor Applications"]
+    G --> H["Allotment of Shares"]
+    H --> I["Stock Exchange Listing"]
+
+    style A fill:#123B68,color:#fff
+    style E fill:#087E8B,color:#fff
+    style I fill:#087E8B,color:#fff
+```
+
+**Key stages:** Due diligence, prospectus preparation, regulatory approval, subscription, allotment and listing.
+
+---
 
