@@ -225,3 +225,94 @@ flowchart TD
 
 ---
 
+---
+
+# 📊 FINANCIAL ANALYTICS & MARKET RESEARCH
+
+<p align="center">
+  <i>Exploring financial performance, market trends and investment opportunities</i>
+</p>
+
+<table width="100%">
+<tr>
+<td width="50%" align="center">
+
+### 📈 IPO VALUATION
+
+<img src="https://img.shields.io/badge/MARKET-ANALYSIS-123B68?style=for-the-badge"/>
+
+- Issue price analysis
+- Subscription trends
+- Listing performance
+- Peer comparison
+
+</td>
+<td width="50%" align="center">
+
+### 🏦 FINANCIAL ANALYSIS
+
+<img src="https://img.shields.io/badge/FINANCIAL-REPORTING-123B68?style=for-the-badge"/>
+
+- Income statement analysis
+- Balance sheet review
+- Cash flow analysis
+- Financial ratios
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+### 💳 BANKING ANALYSIS
+
+<img src="https://img.shields.io/badge/BANKING-OPERATIONS-123B68?style=for-the-badge"/>
+
+- Transaction verification
+- Payment processing
+- Bank reconciliation
+- Operational controls
+
+</td>
+<td width="50%" align="center">
+
+### 🛡️ COMPLIANCE ANALYSIS
+
+<img src="https://img.shields.io/badge/RISK-COMPLIANCE-123B68?style=for-the-badge"/>
+
+- Customer due diligence
+- KYC documentation
+- AML monitoring
+- Risk identification
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📚 FINANCE KNOWLEDGE
+
+```text
+INVESTMENT BANKING
+        |
+        |-- Front Office
+        |-- Middle Office
+        |-- Back Office
+        |
+CAPITAL MARKETS
+        |
+        |-- Equity Markets
+        |-- Debt Markets
+        |-- Derivatives
+        |-- IPO Process
+        |
+FINANCIAL OPERATIONS
+        |
+        |-- Trade Life Cycle
+        |-- Reconciliation
+        |-- Settlement
+        |-- Compliance
+```
+
+---
+
