@@ -179,4 +179,28 @@ A study of customer due diligence, AML controls and financial crime prevention.
 
 ---
 
+---
+
+# 📊 INVESTMENT BANKING – TRADE LIFE CYCLE
+
+```mermaid
+flowchart TD
+    A["Trade Initiation"] --> B["Order Placement"]
+    B --> C["Trade Execution"]
+    C --> D["Trade Confirmation"]
+    D --> E["Clearing"]
+    E --> F["Settlement"]
+    F --> G["Reconciliation"]
+    G --> H["Trade Closure"]
+
+    style A fill:#123B68,color:#fff
+    style C fill:#123B68,color:#fff
+    style F fill:#087E8B,color:#fff
+    style H fill:#087E8B,color:#fff
+```
+
+**Key stages:** Trade execution, confirmation, clearing, settlement and reconciliation are essential components of the trade lifecycle.
+
+---
+
 
