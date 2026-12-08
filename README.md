@@ -11,6 +11,14 @@
 
 ## 👨‍💼 ABOUT ME
 
+<div align="center">
+  <img src="assets/profile-photo.jpg"
+       width="180"
+       style="border-radius:50%;"
+       alt="Anil - Finance Professional"/>
+</div>
+
+
 Commerce graduate (2026) with a strong interest in Finance, Investment Banking Operations and Financial Markets.
 
 I have completed the Certificate in Investment Banking Operations Professional (CIBOP) from Imarticus Learning, gaining practical exposure to financial operations and capital markets.
