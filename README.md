@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:123B68,100:00B4D8&height=190&section=header&text=ANIL&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=FINANCE%20%7C%20INVESTMENT%20BANKING%20%7C%20FINANCIAL%20ANALYSIS&descSize=14&descAlignY=60&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:123B68,100:00B4D8&height=190&section=header&text=ANIL KUMAWAT&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=FINANCE%20%7C%20INVESTMENT%20BANKING%20%7C%20FINANCIAL%20ANALYSIS&descSize=14&descAlignY=60&animation=fadeIn" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=650&lines=Welcome+to+my+Finance+Portfolio;Investment+Banking+Operations;Financial+Analysis+%7C+Capital+Markets;Always+Learning+%7C+Always+Growing" />
 
