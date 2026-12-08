@@ -159,23 +159,7 @@ A study of customer due diligence, AML controls and financial crime prevention.
 
 ---
 
-<h2 align="center">📌 PROFESSIONAL STRENGTHS</h2>
 
-<p align="center">
-<img src="https://img.shields.io/badge/Analytical_Thinking-00A6C7?style=flat-square"/>
-<img src="https://img.shields.io/badge/Attention_to_Detail-00A6C7?style=flat-square"/>
-<img src="https://img.shields.io/badge/Problem_Solving-00A6C7?style=flat-square"/>
-<img src="https://img.shields.io/badge/Adaptability-00A6C7?style=flat-square"/>
-</p>
-
----
-
-
----
-
-<div align="center">
-
-### 👀 PROFILE VISITORS
 
 <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE+VIEWS&color=00B4D8&style=for-the-badge" />
 
