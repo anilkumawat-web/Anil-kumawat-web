@@ -11,13 +11,6 @@
 
 ## 👨‍💼 ABOUT ME
 
-<div align="center">
-  <img src="assets/profile-photo.jpg"
-       width="180"
-       style="border-radius:50%;"
-       alt="Anil - Finance Professional"/>
-</div>
-
 
 Commerce graduate (2026) with a strong interest in Finance, Investment Banking Operations and Financial Markets.
 
@@ -164,6 +157,25 @@ A study of customer due diligence, AML controls and financial crime prevention.
 </td>
 </tr>
 </table>
+
+---
+
+---
+
+<h2 align="center">🤝 LET'S CONNECT</h2>
+
+<p align="center">
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <i>Interested in Finance, Investment Banking and Financial Markets.</i>
+</p>
 
 ---
 
