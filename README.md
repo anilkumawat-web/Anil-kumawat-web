@@ -63,18 +63,6 @@ Advanced Excel • Microsoft PowerPoint • Microsoft Office • Financial Data 
 
 ---
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:123B68,100:071426&height=110&section=footer"/>
-
-**BUILDING KNOWLEDGE. ANALYSING FINANCE. CREATING IMPACT.**
-
-</div>
-
----
-
----
-
 # 💼 FEATURED FINANCE PROJECTS
 
 ### 🏦 Banking Operations & Financial Analysis
